@@ -11,16 +11,14 @@ header {
     color: white;
 }
 
-header .container {
+.header-flex {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.logo {
-    margin: 0;
-    font-size: 24px;
-    font-weight: bold;
+.logo-img {
+    height: 80px;
 }
 
 nav a {
@@ -52,7 +50,7 @@ nav a {
     margin-top: 15px;
 }
 
-.services, .metal-info, .contact {
+.services, .metal-info, .about, .contact {
     padding: 60px 0;
     background: white;
     margin-top: 20px;
